@@ -13,7 +13,11 @@ Responsive fitness landing page built with native HTML, CSS, and JavaScript, sli
 ```text
 fitness/
 ├── assets/
-│   └── mockup.png
+│   └── favicon/
+│   └── icons/
+│   └── image/
+├── public
+│   └── preview.png
 ├── src/
 │   ├── css/
 │   │   ├── base.css
