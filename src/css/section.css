@@ -1,0 +1,222 @@
+/* Hero */
+.hero-section {
+  width: 100%;
+  padding: var(--paddingSection);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Marquee */
+
+.marquee {
+  width: 100%;
+  background: var(--primaryColor);
+  overflow: hidden;
+}
+
+.marquee ul {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+
+  width: max-content;
+  padding: 20px 30px;
+
+  animation: marquee-scroll 20s linear infinite;
+}
+
+.marquee ul li {
+  flex-shrink: 0;
+
+  color: var(--baseColorWhite);
+  font-size: var(--fontSizeMedium);
+  font-weight: 600;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Video Section */
+
+.video-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-section .video-container {
+  position: relative;
+  z-index: 1;
+
+  margin-inline: 90px;
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+.video-section .video-thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* =========================
+   ABOUT & CONTACT SECTION
+========================= */
+
+.info-section {
+  margin-top: -120px;
+  padding: 200px 90px 90px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+
+  background: color-mix(in srgb, var(--primaryColor) 25%, black);
+}
+
+.about-container {
+  flex: 1 1 400px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.about-container .about-title {
+  max-width: 700px;
+}
+
+.about-container .about-paragraft {
+  max-width: 660px;
+  color: var(--baseColorWhite);
+}
+
+/* trainer section */
+
+.trainer-section {
+  width: 100%;
+  padding: 40px 90px;
+}
+
+/* Trainer Header */
+
+.trainer-section .trainer-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 100px;
+
+  margin-bottom: 80px;
+}
+
+.trainer-header .trainer-banner {
+  display: block;
+  width: 35%;
+  max-width: 436px;
+  height: auto;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+.trainer-header .trainer-intro {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  color: var(--baseColorWhite);
+}
+
+.trainer-intro .trainer-title {
+  font-size: var(--fontSizeMedium);
+}
+
+.trainer-intro .trainer-description {
+  max-width: 800px;
+}
+
+/* Trainer Cards */
+
+.trainer-list {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+
+  color: var(--baseColorWhite);
+}
+
+/* Review Section */
+
+.review-section {
+  width: 100%;
+  max-width: 1300px;
+
+  margin-inline: auto;
+  padding: 24px 0 80px 24px;
+}
+
+.review-title {
+  margin-bottom: 60px;
+
+  color: var(--baseColorWhite);
+  font-size: var(--fontSizeMedium);
+  font-weight: 600;
+  text-align: center;
+}
+
+.review-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    gap: 28px;
+  }
+
+  .info-section {
+    padding: 160px 32px 50px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section {
+    gap: 24px;
+  }
+
+  .info-section {
+    margin-top: -40px;
+    padding: 80px 20px 40px;
+
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .trainer-section {
+    padding: 20px;
+  }
+
+  .review-section {
+    padding: 24px 20px;
+  }
+}
